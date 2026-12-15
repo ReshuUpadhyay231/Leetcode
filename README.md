@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1899-merge-triplets-to-form-target-triplet/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
@@ -117,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
@@ -182,6 +184,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0037-sudoku-solver](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/0037-sudoku-solver/) | Hard |
 | [0073-set-matrix-zeroes](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/0073-set-matrix-zeroes/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/0240-search-a-2d-matrix-ii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
@@ -286,6 +289,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
