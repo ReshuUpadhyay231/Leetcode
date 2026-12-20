@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -67,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1992-find-all-groups-of-farmland](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
@@ -329,4 +331,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
