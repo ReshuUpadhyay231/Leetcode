@@ -98,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -144,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2181-merge-nodes-in-between-zeros](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3894-traffic-signal-color](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -238,6 +240,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3870-count-commas-in-range](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/3871-count-commas-in-range-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
