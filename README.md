@@ -80,6 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -278,6 +279,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
