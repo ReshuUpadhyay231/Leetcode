@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
@@ -169,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2262-total-appeal-of-a-string](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -227,6 +229,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0078-subsets](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/0078-subsets/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -330,6 +333,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -366,4 +370,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
