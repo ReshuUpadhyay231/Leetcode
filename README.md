@@ -92,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0412-fizz-buzz](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
 | [0763-partition-labels](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/0763-partition-labels/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/1796-second-largest-digit-in-a-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -180,6 +181,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0763-partition-labels](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/0763-partition-labels/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Easy/1796-second-largest-digit-in-a-string/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/ReshuUpadhyay231/Leetcode/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
